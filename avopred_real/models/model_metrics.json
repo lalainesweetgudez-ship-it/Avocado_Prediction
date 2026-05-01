@@ -1,0 +1,234 @@
+{
+  "best_model": "RandomForestClassifier",
+  "selection_metric": "test_macro_f1",
+  "models": {
+    "LogisticRegression": {
+      "cv_accuracy_mean": 0.985,
+      "cv_accuracy_std": 0.02999999999999998,
+      "cv_macro_f1_mean": 0.9839718451483158,
+      "cv_macro_f1_std": 0.03205630970336854,
+      "test_accuracy": 1.0,
+      "test_macro_f1": 1.0,
+      "classification_report": {
+        "breaking": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        },
+        "firm-ripe": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        },
+        "hard": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        },
+        "pre-conditioned": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        },
+        "ripe": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 50.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 50.0
+        }
+      }
+    },
+    "RandomForestClassifier": {
+      "cv_accuracy_mean": 1.0,
+      "cv_accuracy_std": 0.0,
+      "cv_macro_f1_mean": 1.0,
+      "cv_macro_f1_std": 0.0,
+      "test_accuracy": 1.0,
+      "test_macro_f1": 1.0,
+      "classification_report": {
+        "breaking": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        },
+        "firm-ripe": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        },
+        "hard": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        },
+        "pre-conditioned": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        },
+        "ripe": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 50.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 50.0
+        }
+      }
+    },
+    "ExtraTreesClassifier": {
+      "cv_accuracy_mean": 1.0,
+      "cv_accuracy_std": 0.0,
+      "cv_macro_f1_mean": 1.0,
+      "cv_macro_f1_std": 0.0,
+      "test_accuracy": 1.0,
+      "test_macro_f1": 1.0,
+      "classification_report": {
+        "breaking": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        },
+        "firm-ripe": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        },
+        "hard": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        },
+        "pre-conditioned": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        },
+        "ripe": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 50.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 50.0
+        }
+      }
+    }
+  },
+  "metadata": {
+    "dataset_rows": 250,
+    "feature_columns": [
+      "firmness",
+      "hue",
+      "saturation",
+      "brightness",
+      "sound_db",
+      "weight_g",
+      "size_cm3",
+      "color_category"
+    ],
+    "numeric_columns": [
+      "firmness",
+      "hue",
+      "saturation",
+      "brightness",
+      "sound_db",
+      "weight_g",
+      "size_cm3"
+    ],
+    "categorical_columns": [
+      "color_category"
+    ],
+    "target_column": "ripeness",
+    "classes": [
+      "breaking",
+      "firm-ripe",
+      "hard",
+      "pre-conditioned",
+      "ripe"
+    ],
+    "color_categories": [
+      "black",
+      "dark green",
+      "green",
+      "purple"
+    ],
+    "ranges": {
+      "firmness": {
+        "min": 10.3,
+        "max": 98.8
+      },
+      "hue": {
+        "min": 1.0,
+        "max": 329.0
+      },
+      "saturation": {
+        "min": 30.0,
+        "max": 99.0
+      },
+      "brightness": {
+        "min": 10.0,
+        "max": 78.0
+      },
+      "sound_db": {
+        "min": 30.0,
+        "max": 79.0
+      },
+      "weight_g": {
+        "min": 152.0,
+        "max": 299.0
+      },
+      "size_cm3": {
+        "min": 100.0,
+        "max": 299.0
+      }
+    }
+  }
+}

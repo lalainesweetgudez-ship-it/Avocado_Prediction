@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    background: #dcf4c9;
+}
+
+.sidebar {
+    width: 220px;
+    min-height: 100vh;
+    background: #f4f1ee;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar .logo {
+    color: #1b4332;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: #1b4332;
+    background: #dcf4c9;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    display: block;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.sidebar a:hover {
+    background: #2d6a4f;
+    color: white;
+    transform: translateX(5px);
+}
+
+.sidebar a.active {
+    background: #2d6a4f;
+    color: white;
+}
+
+.main-content {
+    flex: 1;
+    padding: 40px;
+    text-align: center;
+}
+
+.main-content h1 {
+    color: #1b4332;
+    margin-bottom: 30px;
+}
+
+.home-center {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    max-width: 560px;
+    margin: auto;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.home-center img {
+    width: 120px;
+    margin-bottom: 20px;
+}
+
+.home-center p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+}
+
+footer {
+    margin-top: 40px;
+    font-size: 12px;
+    color: #181717;
+}
+
+.alert {
+    max-width: 560px;
+    margin: 0 auto 18px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    font-size: 14px;
+    text-align: left;
+}
+
+.alert-success {
+    background: #e8f7ea;
+    color: #1b4332;
+    border: 1px solid #74c69d;
+}
+
+.alert-error {
+    background: #fdeaea;
+    color: #8a1c1c;
+    border: 1px solid #f5b7b1;
+}
+
+.cta-group {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.cta-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 18px;
+    border-radius: 10px;
+    background: #1b4332;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    background: #2d6a4f;
+}
+
+.cta-btn.secondary {
+    background: #f4f1ee;
+    color: #1b4332;
+    border: 1px solid #1b4332;
+}
+
+.cta-btn.secondary:hover {
+    background: #dce9d1;
+}
+
+@media (max-width: 900px) {
+    body {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+    }
+}

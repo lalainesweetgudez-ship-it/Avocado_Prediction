@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #f4f6f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+
+.forgot-wrapper {
+    width: 100%;
+    max-width: 420px;
+}
+
+.forgot-card {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.logo-section {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.logo-section img {
+    width: 65px;
+    margin-bottom: 10px;
+}
+
+.logo-section h1 {
+    font-size: 18px;
+    color: #1b4332;
+    margin-bottom: 5px;
+}
+
+.logo-section p {
+    font-size: 13px;
+    color: #555;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 11px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.form-group input:focus {
+    border-color: #2d6a4f;
+    outline: none;
+}
+
+.forgot-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #1b4332;
+    border: none;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.forgot-btn:hover {
+    background-color: #2d6a4f;
+}
+
+.switch-page {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 13px;
+    color: #555;
+}
+
+.switch-page a {
+    text-decoration: none;
+    color: #2d6a4f;
+    font-weight: 600;
+}
+
+.switch-page a:hover {
+    text-decoration: underline;
+    color: #1b4332;
+}
+
+.alert {
+    padding: 12px 14px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    font-size: 14px;
+}
+
+.alert-success {
+    background: #e8f7ea;
+    color: #1b4332;
+    border: 1px solid #74c69d;
+}
+
+.alert-error {
+    background: #fdeaea;
+    color: #8a1c1c;
+    border: 1px solid #f5b7b1;
+}
+
+.alert-info {
+    background: #eef5ff;
+    color: #17426b;
+    border: 1px solid #9fc5e8;
+}
+
+.inline-link {
+    color: inherit;
+    font-weight: 700;
+}

@@ -1,0 +1,166 @@
+/* ===== GENERAL ===== */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #dcf4c9;
+    margin: 0;
+}
+
+.container {
+    padding: 20px;
+}
+
+.title-section h2{
+  color:#134a31;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.title-section p{
+    color:#2d6a4f;
+    font-size: 15px;
+}
+
+/* ===== HEADER ===== */
+.page-header {
+    display: flex;
+    justify-content: flex-start; /* 👈 FIX: gikan space-between to left */
+    align-items: center;
+    margin-bottom: 20px;
+    text-align: left; /* 👈 FIX */
+}
+
+/* BUTTONS CONTAINER */
+.header-links {
+    display: flex;
+    gap: 10px;
+    margin-left: auto; /* 👈 optional: push buttons slightly right inside header */
+}
+
+/* BUTTON STYLE */
+.header-links a {
+    padding: 8px 15px;
+    background: #2d6a4f;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.header-links a:hover {
+    opacity: 0.9;
+}
+
+/* ===== TABLE ===== */
+.prediction-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.8);
+}
+
+.prediction-table th {
+    background: #2d6a4f;
+    color: white;
+    padding: 8px;
+    text-align: center;
+}
+
+.prediction-table td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+/* Name color */
+.prediction-table td:first-child {
+    color: #1b4332;
+    font-weight: 600;
+}
+
+.action-btn {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 13px;
+    margin-right: 5px;
+}
+
+.edit-btn {
+    background-color: #1b4332;
+    color: white;
+}
+
+.edit-btn:hover {
+    opacity: 0.85;   
+}
+
+.delete-btn {
+    background-color: #d00000;
+    color: white;
+}
+
+.delete-btn:hover {
+    opacity: 0.85;   
+}
+
+/* ===== MODAL ===== */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    top: 0;
+    left: 0;
+}
+
+.modal-content {
+    background: #dcf4c9;
+    width: 350px;
+    
+    /* 🔥 FIX IMPORTANT */
+    max-height: 80vh;
+    overflow-y: auto;
+
+    margin: 5% auto;
+    padding: 20px;
+    border-radius: 10px;
+
+    position: relative;
+}
+
+.modal-content h3 {
+    text-align: center;
+}
+
+.modal-content form {
+    display: flex;
+    flex-direction: column;
+}
+
+.modal-content label {
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.modal-content input {
+    padding: 8px;
+    margin-top: 5px;
+}
+
+.modal-content button {
+    margin-top: 15px;
+    padding: 10px;
+    background: #2d6a4f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.close {
+    float: right;
+    cursor: pointer;
+}
